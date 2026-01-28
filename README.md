@@ -43,6 +43,9 @@ This project analyzes customer churn to identify key factors influencing custome
 
 - Target high-risk customers with personalized offers
 
+## Dashboard
+![image](https://github.com/Aishwarya-work/Customer-Churn-Analysis-PowerBI/blob/main/Customer_churn_analysis.png)
+
 ## Author
 
 Aishwarya M
